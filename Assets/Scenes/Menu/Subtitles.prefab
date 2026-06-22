@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6984883767418758768
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1679824736098997249}
+  - component: {fileID: 1349829433742617142}
+  m_Layer: 0
+  m_Name: Subtitles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1679824736098997249
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6984883767418758768}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 960, y: 570, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1349829433742617142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6984883767418758768}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6db2ed4403daa5b44ba588e5b5461e22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  subtitleText: {fileID: 0}
+  subtitles:
+  - text: Hello there, mate! It`s Sheriff Rogers talking to you.
+    delay: 10.5
+    duration: 3
+  - text: Listen. I don`t have much time, so try and hang onto this.
+    delay: 0.5
+    duration: 4
+  - text: "Ashford\u2026 well, it\u2019s got itself a problem."
+    delay: 0.5
+    duration: 3
+  - text: "Some bastard\u2019s been picking people off, one at a time."
+    delay: 0.5
+    duration: 3
+  - text: Four homicides in five damn weeks.
+    delay: 0.5
+    duration: 3
+  - text: "You remember how we handled things back in \u2019Nam\u2026 same rules
+      apply."
+    delay: 0.5
+    duration: 5
+  - text: "Watch your back, trust your instincts, and for God\u2019s sake, don\u2019t
+      trust anyone too fast. "
+    delay: 0.5
+    duration: 6
+  - text: Even folks that look friendly.
+    delay: 0.5
+    duration: 1
+  - text: "People here\u2026 they\u2019re good at hiding things."
+    delay: 0.5
+    duration: 2
+  - text: "I\u2019ve been on the force long enough to smell trouble a mile away. "
+    delay: 0.5
+    duration: 5
+  - text: "and this\u2026 this stinks like a piece of sh*t."
+    delay: 0.5
+    duration: 3
+  - text: 'Keep your gun close, your eyes open, and take notes. '
+    delay: 0.5
+    duration: 3
+  - text: "Don\u2019t rush, don\u2019t panic. You\u2019ve got the instincts for this,
+      kid. I know it."
+    delay: 0.5
+    duration: 3
+  - text: "Call me when you get there. We\u2019ll go over the rest \u2014 how things
+      used to go down.  "
+    delay: 0.5
+    duration: 4
+  - text: "And maybe some lessons the town won\u2019t teach you."
+    delay: 0.5
+    duration: 3
+  - text: Hang in there. End of communication.
+    delay: 0.5
+    duration: 3

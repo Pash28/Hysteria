@@ -1,0 +1,11 @@
+Model Information:
+* title:	Old wooden house
+* source:	https://sketchfab.com/3d-models/old-wooden-house-46a06fe6dbbe4be6999c5c51dde9ec4b
+* author:	Major_Nasya (https://sketchfab.com/Major_Nasya)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Old wooden house" (https://sketchfab.com/3d-models/old-wooden-house-46a06fe6dbbe4be6999c5c51dde9ec4b) by Major_Nasya (https://sketchfab.com/Major_Nasya) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
