@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82b50ed594cb4bf41b7d2103b0ae5e06, type: 3}
+  m_Name: AxeItem
+  m_EditorClassIdentifier: 
+  itemName: Axe
+  description: Who would  keep an axe at home except a lumberjack ? Maybe, a murderer?
+  icon: {fileID: 21300000, guid: 0df46a8ecea14bb49846ee87de9e5ce8, type: 3}

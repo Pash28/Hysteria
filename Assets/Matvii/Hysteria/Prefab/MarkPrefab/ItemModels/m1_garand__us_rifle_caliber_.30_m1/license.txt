@@ -1,0 +1,11 @@
+Model Information:
+* title:	M1 Garand ( US Rifle, Caliber .30, M1)
+* source:	https://sketchfab.com/3d-models/m1-garand-us-rifle-caliber-30-m1-1be4bb0f8c05423abdccb50b779de6e6
+* author:	Sky_Hunter (https://sketchfab.com/Sky_Hunter)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "M1 Garand ( US Rifle, Caliber .30, M1)" (https://sketchfab.com/3d-models/m1-garand-us-rifle-caliber-30-m1-1be4bb0f8c05423abdccb50b779de6e6) by Sky_Hunter (https://sketchfab.com/Sky_Hunter) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

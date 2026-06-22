@@ -1,0 +1,157 @@
+fileFormatVersion: 2
+guid: 9bf20ede0a1e12343a3ff2e6ca5be89f
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\office_-_assets\scene.bin
+    assetPath: Assets\office_-_assets\scene.bin
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Cactus_1024_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Cactus_1024_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Cactus_1024_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Cactus_1024_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Cactus_1024_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Cactus_1024_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Computer_2048_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Computer_2048_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Computer_2048_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Computer_2048_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Computer_2048_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Computer_2048_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Filebox_1024_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Filebox_1024_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Filebox_1024_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Filebox_1024_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Filebox_1024_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Filebox_1024_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Office_PinBoard_Photo_Notepad_1024_baseColor.png
+    assetPath: Assets\office_-_assets\textures\M_Office_PinBoard_Photo_Notepad_1024_baseColor.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Office_PinBoard_Photo_Notepad_1024_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Office_PinBoard_Photo_Notepad_1024_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Office_PinBoard_Photo_Notepad_1024_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Office_PinBoard_Photo_Notepad_1024_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Sigarettes_512_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Sigarettes_512_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Sigarettes_512_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Sigarettes_512_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Sigarettes_512_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Sigarettes_512_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Table_2048_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Table_2048_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Table_2048_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Table_2048_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Table_2048_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Table_2048_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_TapeRecorder_1024_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\M_TapeRecorder_1024_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_TapeRecorder_1024_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_TapeRecorder_1024_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_TapeRecorder_1024_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_TapeRecorder_1024_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_TapeRecorder_Tape_Rotors_Glass_1024_baseColor.png
+    assetPath: Assets\office_-_assets\textures\M_TapeRecorder_Tape_Rotors_Glass_1024_baseColor.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_TapeRecorder_Tape_Rotors_Glass_1024_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_TapeRecorder_Tape_Rotors_Glass_1024_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_TapeRecorder_Tape_Rotors_Glass_1024_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_TapeRecorder_Tape_Rotors_Glass_1024_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Vent_1024_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Vent_1024_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Vent_1024_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Vent_1024_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Vent_1024_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Vent_1024_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\Poster_1024_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\Poster_1024_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\Poster_1024_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\Poster_1024_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\Poster_1024_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\Poster_1024_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\PhotoFrame_20x30_likeA4_512_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\PhotoFrame_20x30_likeA4_512_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\PhotoFrame_20x30_likeA4_512_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\PhotoFrame_20x30_likeA4_512_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\PhotoFrame_20x30_likeA4_512_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\PhotoFrame_20x30_likeA4_512_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Clipboard_Notepad_1024_baseColor.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Clipboard_Notepad_1024_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Clipboard_Notepad_1024_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Clipboard_Notepad_1024_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Clipboard_Notepad_1024_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Clipboard_Notepad_1024_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_OfficeStool_Bin_2048_baseColor.png
+    assetPath: Assets\office_-_assets\textures\M_OfficeStool_Bin_2048_baseColor.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_OfficeStool_Bin_2048_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_OfficeStool_Bin_2048_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_OfficeStool_Bin_2048_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_OfficeStool_Bin_2048_normal.jpeg
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Lamps_CCTV_2048.001_baseColor.png
+    assetPath: Assets\office_-_assets\textures\M_Lamps_CCTV_2048.001_baseColor.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Lamps_CCTV_2048.001_metallicRoughness.png
+    assetPath: Assets\office_-_assets\textures\M_Lamps_CCTV_2048.001_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\office_-_assets\textures\M_Lamps_CCTV_2048.001_normal.jpeg
+    assetPath: Assets\office_-_assets\textures\M_Lamps_CCTV_2048.001_normal.jpeg
+  reportItems: []

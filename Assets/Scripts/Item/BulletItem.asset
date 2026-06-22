@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82b50ed594cb4bf41b7d2103b0ae5e06, type: 3}
+  m_Name: BulletItem
+  m_EditorClassIdentifier: 
+  itemName: Bullets
+  description: Use bullets by pressing on them in inventory to reload a riffle.
+  icon: {fileID: 21300000, guid: f11449e6e12f8a8469a47cd76cd49144, type: 3}
+  worldPrefab: {fileID: 1232035936871322954, guid: d68e27402542f0b4fa0a282754e94fbc,
+    type: 3}
